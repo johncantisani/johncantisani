@@ -8,6 +8,8 @@ I work primarily with Python, TypeScript, Java, and C++, with a background in in
 
 I enjoy solving technical problems, building reliable software, and exploring practical applications of AI.
 
+All repositories are private!
+
 📍 St. Louis, Missouri, USA
 
 ---
